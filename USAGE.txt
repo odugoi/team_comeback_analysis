@@ -1,0 +1,23 @@
+Game-state dataset files with reaction time
+==========================================
+
+New raw columns added:
+- first_goal_minute
+- equalizer_minute
+
+New derived columns added:
+- reaction_time_to_equalize
+- equalized_after_conceding_first
+
+Interpretation:
+- first_goal_minute: minute of the first goal in the match
+- equalizer_minute: minute when the team made the score level after conceding first
+- reaction_time_to_equalize: equalizer_minute - first_goal_minute
+
+Use equalizer_minute only when:
+- the opponent scored first
+- the team later equalized
+
+Example command:
+python build_game_state_dataset_reaction_time.py --input raw_match_input_template_reaction_time.csv --output output/game_state_dataset_reaction_time.csv --summary-output output/game_state_summary_reaction_time.csv
+ 

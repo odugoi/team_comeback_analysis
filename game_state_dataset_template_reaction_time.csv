@@ -1,0 +1,5 @@
+date,team,opponent,home_away,goals_for,goals_against,goal_difference,first_goal_team,first_goal_minute,equalizer_minute,reaction_time_to_equalize,scored_first,conceded_first,equalized_after_conceding_first,result,points,competition,season,notes
+2025-08-03,FC Basel,FC Zurich,H,2,1,1,team,14,,,1,0,0,W,3,Swiss Super League,2025/2026,Team scored first and won.
+2025-08-10,FC Basel,Young Boys,A,2,3,-1,opponent,27,58,31,0,1,1,L,0,Swiss Super League,2025/2026,"Team conceded first and later equalized, but still lost."
+2025-08-17,FC Basel,Lugano,H,0,0,0,none,,,,0,0,0,D,1,Swiss Super League,2025/2026,Scoreless draw.
+2025-08-24,FC Basel,Servette,A,1,1,0,opponent,35,62,27,0,1,1,D,1,Swiss Super League,2025/2026,Team conceded first and equalized.

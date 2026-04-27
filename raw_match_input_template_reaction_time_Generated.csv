@@ -1,0 +1,25 @@
+date,team,opponent,home_away,goals_for,goals_against,first_goal_team,first_goal_minute,equalizer_minute,competition,season,notes
+2025-08-03,FC Basel,FC Zurich,H,2,1,team,14,,Swiss Super League,2025/2026,Team scored first and won.
+2025-08-10,FC Basel,Young Boys,A,2,3,opponent,27,58,Swiss Super League,2025/2026,"Team conceded first and later equalized, but still lost."
+2025-08-17,FC Basel,Lugano,H,0,0,none,,,Swiss Super League,2025/2026,Scoreless draw.
+2025-08-24,FC Basel,Servette,A,1,1,team,35,62,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-09-01,FC Basel,Servette,H,4,1,opponent,19,35,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-09-08,FC Basel,Servette,A,2,2,opponent,39,55,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-09-15,FC Basel,Servette,H,1,2,opponent,65,83,Swiss Super League,2025/2026,"Team conceded first and later equalized, but still lost."
+2025-09-22,FC Basel,Servette,A,1,3,team,11,,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-09-29,FC Basel,Servette,H,3,3,opponent,16,35,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-10-06,FC Basel,Servette,A,2,1,team,48,,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-10-13,FC Basel,Servette,H,0,1,opponent,51,,Swiss Super League,2025/2026,Team conceded first and equalized.
+2025-10-20,FC Basel,Servette,A,1,1,opponent,65,75,Swiss Super League,2025/2026,Team conceded first and equalized.
+2024-08-03,FC Basel,FC Zurich,H,5,1,team,14,,Swiss Super League,2024/2025,Team scored first and won.
+2024-08-10,FC Basel,Young Boys,A,2,3,opponent,27,58,Swiss Super League,2024/2025,"Team conceded first and later equalized, but still lost."
+2024-08-17,FC Basel,Lugano,H,4,4,none,,,Swiss Super League,2024/2025,Scoreless draw.
+2024-08-24,FC Basel,Servette,A,1,1,team,35,62,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-09-01,FC Basel,Servette,H,4,1,opponent,19,35,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-09-08,FC Basel,Servette,A,2,5,opponent,39,55,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-09-15,FC Basel,Servette,H,1,2,opponent,65,83,Swiss Super League,2024/2025,"Team conceded first and later equalized, but still lost."
+2024-09-22,FC Basel,Servette,A,3,4,team,11,,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-09-29,FC Basel,Servette,H,3,3,opponent,16,35,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-10-06,FC Basel,Servette,A,4,3,team,48,,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-10-13,FC Basel,Servette,H,0,1,opponent,51,,Swiss Super League,2024/2025,Team conceded first and equalized.
+2024-10-20,FC Basel,Servette,A,1,1,opponent,65,75,Swiss Super League,2024/2025,Team conceded first and equalized.
