@@ -1,0 +1,33 @@
+date,team,opponent,home_away,goals_for,goals_against,first_goal_team,first_goal_minute,equalizer_minute,competition,season,notes
+26/07/2025,FC_Basel,FC_St._Gallen,A,1,2,team,40,,Swiss Super League,2025/2026,Team scored first but lost the match.
+02/08/2025,FC Basel,Grasshoppers ,H,2,1,team,45,,Swiss Super League,2025/2026,Team scored first and won.
+06/08/2025,FC Basel,Young Boys ,H,4,1,opponent,17,39,Swiss Super League,2025/2026,Team conceded first but equalized and won.
+10/08/2025,FC Basel,FC_Lugano,A,1,3,opponent,11,63,Swiss Super League,2025/2026,Team conceded first and equalized but lost.
+30/08/2025,FC Basel,FC_Sion,A,1,0,team,14,,Swiss Super League,2025/2026,Team scored first and won.
+03/09/2025,FC Basel,FC_Thun ,A,3,1,team,24,,Swiss Super League,2025/2026,Team scored first and won.
+28/09/2025,FC Basel,FC_Lucern,H,1,2,opponent,15,53,Swiss Super League,2025/2026,Team conceded first and equalized but lost.
+05/10/2025,FC Basel,Servette_FC,A,3,0,team,5,,Swiss Super League,2025/2026,Team scored first and won.
+18/10/2025,FC Basel,FC_Winterthur,H,3,0,team,4,,Swiss Super League,2025/2026,Team scored first and won.
+26/10/2025,FC Basel,Lausanne-Sport ,A,1,5,opponent,6,85,Swiss Super League,2025/2026,Team conceded first and equalized but lost.
+29/10/2025,FC Basel,FC_Zurich,H,2,0,team,13,,Swiss Super League,2025/2026,Team scored first and won.
+02/11/2025,FC Basel,Young_Boys ,A,0,0,none,0,,Swiss Super League,2025/2026,Scoreless draw
+09/11/2025,FC Basel,FC_Lugano,H,0,1,opponent,62,,Swiss Super League,2025/2026,Team conceded first and lost.
+23/11/2025,FC Basel,Grasshoppers,A,1,1,opponent,13,33,Swiss Super League,2025/2026,Team conceded first and equalized but lost.
+30/11/2025,FC Basel,FC_St._Gallen,H,0,0,none,0,,Swiss Super League,2025/2026,Scoreless draw
+07/12/2025,FC Basel,FC_Winterthur,A,2,1,team,29,,Swiss Super League,2025/2026,Team scored first and won.
+14/12/2025,FC Basel,Lausanne-Sport ,H,0,0,none,0,,Swiss Super League,2025/2026,Scoreless draw
+17/12/2025,FC Basel,FC_Lucern,A,2,1,team,49,,Swiss Super League,2025/2026,Team scored first and won.
+20/12/2025,FC Basel,Servette_FC,H,1,1,opponent,29,64,Swiss Super League,2025/2026,Team conceded first and equalized
+18/01/2026,FC Basel,FC_Sion,H,1,1,team,4,,Swiss Super League,2024/2025,Team scored first but drew the match
+25/01/2026,FC Basel,FC_Zurich,A,4,3,opponent,1,11,Swiss Super League,2024/2025,"Team conceded first, equalized and won."
+01/02/2026,FC Basel,FC_Thun ,H,1,2,opponent,15,57,Swiss Super League,2024/2025,Team conceded first and equalized but lost.
+08/02/2026,FC Basel,FC_Zurich,H,2,1,opponent,16,90,Swiss Super League,2024/2025,"Team conceded first, equalized and won."
+12/02/2026,FC Basel,FC_Sion,A,0,2,opponent,41,,Swiss Super League,2024/2025,Team conceded first and lost.
+15/02/2026,FC Basel,FC_Lugano,H,1,1,team,30,,Swiss Super League,2024/2025,Team scored first but drew the match
+22/02/2026,FC Basel,FC_Lucern,A,2,4,opponent,30,45,Swiss Super League,2024/2025,Team conceded first and equalized but lost.
+01/03/2026,FC Basel,Lausanne-Sport ,A,2,1,team,1,,Swiss Super League,2024/2025,Team scored first and won.
+05/03/2026,FC Basel,Grasshoppers,H,1,0,team,51,,Swiss Super League,2024/2025,Team scored first and won.
+08/03/2026,FC Basel,FC_St._Gallen,A,0,3,opponent,9,,Swiss Super League,2024/2025,Team conceded first and lost.
+15/03/2026,FC Basel,Servette_FC,H,3,1,team,45,,Swiss Super League,2024/2025,Team scored first and won.
+22/03/2026,FC Basel,FC_Winterthur,A,2,0,team,15,,Swiss Super League,2024/2025,Team scored first and won.
+04/04/2026,FC Basel,Young Boys ,H,3,3,opponent,27,36,Swiss Super League,2024/2025,Team conceded first and equalized
